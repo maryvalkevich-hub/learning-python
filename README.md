@@ -46,11 +46,16 @@
   - **List comprehensions:** mapping, filtering, nested conditions
   - **Sorting:** `sort(key=...)`, `sorted()`, `reverse=True`, stability; bubble & selection sort implemented manually
   - Built-ins on lists: `len()`, `sum()`, `min()`, `max()`, `in` operator
-- [x] **Functions (Часть 1):** `def`, функции без параметров, вызов функции, тело функции
+- [x] **Functions (Функции):**
+  - Без параметров: `def`, тело, вызов
+  - С параметрами: параметры vs аргументы, позиционная передача
+  - Локальные и глобальные переменные, область видимости
+  - Возврат значения: `return`, отличие от `print`, композиция, возврат списков
+  - Списочные выражения внутри функций
 
 ### In Progress 🔄
 
-- [ ] **Функции (Functions), Часть 2:** параметры и аргументы, `return`, области видимости (scope)
+- [ ] Экзамен по функциям
 - [ ] Технический английский: чтение документации и учебников на английском
 
 ### Upcoming 📅
@@ -103,7 +108,7 @@ This repository is carefully organized to reflect my learning journey:
 - `03_loops/`: `for`, `while`, nested loops, optimization.
 - `04_strings/`: All string manipulation tasks, Unicode experiments, formatting, and the final exam solutions.
 - `05_lists/`: List creation, indexing, slicing, methods, comprehensions, sorting algorithms, and exam solutions.
-- `06_functions/`: *(In progress)* Functions without parameters, then parameters, `return`, scope.
+- `06_functions/`: Functions without/with parameters, local & global scope, return values and composition. All module tasks solved.
 - `projects/`: *(Coming soon)* Architecture and code for personal utility apps.
 
 *Key focus: Writing clean, readable, and "Pythonic" code, with detailed comments and docstrings.*
